@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 108 108">
+  <!-- Vox the Fox, Voxendium app icon master (Classics theme). 108-unit grid = Android adaptive icon canvas.
+       Theme variants: swap the tile fill (#231F18) and the headphone fill (#D9A441); fur stays fixed. See DESIGN.md. -->
+  <rect width="108" height="108" rx="24" fill="#231F18"/>
+  <g transform="translate(54 54) scale(1.06) translate(-54 -49)">
+    <!-- headphones: band and cups sit behind the ears and head -->
+    <path d="M20 48 C20 2.7 88 2.7 88 48" stroke="#D9A441" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="18" cy="52" rx="7.5" ry="12.5" fill="#D9A441"/>
+    <ellipse cx="90" cy="52" rx="7.5" ry="12.5" fill="#D9A441"/>
+    <path d="M15.4 42 A7.5 12.5 0 0 0 15.4 62" stroke="#17140F" stroke-opacity="0.28" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M92.6 42 A7.5 12.5 0 0 1 92.6 62" stroke="#17140F" stroke-opacity="0.28" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <!-- ears -->
+    <path d="M31 52 L18 10 L50 40 Z" fill="#E9B872"/>
+    <path d="M77 52 L90 10 L58 40 Z" fill="#E9B872"/>
+    <path d="M33 45 L25 20 L45 39 Z" fill="#F2C98A"/>
+    <path d="M75 45 L83 20 L63 39 Z" fill="#F2C98A"/>
+    <!-- head, muzzle, nose, closed eyes -->
+    <path d="M27 50 Q54 29 81 50 Q88 58 84 66 L68 78 Q54 88 40 78 L24 66 Q20 58 27 50 Z" fill="#E9B872"/>
+    <path d="M41 68 Q54 61 67 68 L61 79 Q54 85 47 79 Z" fill="#FFF1D6"/>
+    <ellipse cx="54" cy="78" rx="3.6" ry="2.8" fill="#17140F"/>
+    <path d="M40 59 Q44.5 62.5 49 59" stroke="#17140F" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+    <path d="M59 59 Q63.5 62.5 68 59" stroke="#17140F" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
