@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join a listening room</title>
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Voxendium">
+<meta property="og:title" content="Join a listening room">
+<meta property="og:description" content="You were invited to listen to an audiobook together in Voxendium.">
+<meta property="og:url" content="https://voxendium.com/join.html">
+<meta property="og:image" content="https://voxendium.com/img/feature-graphic.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17140f">
+<meta name="description" content="You were invited to listen to an audiobook together in Voxendium.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=c1104255">
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="guides.html">Guides</a></nav>
+<header>
+<div class="logo"><img src="icon.svg" alt="Vox the fox, wearing headphones"><div><h1>Join a listening room</h1><p class="pitch">Listen Together</p></div></div>
+</header>
+<main>
+<p class="intro">You were invited to listen to an audiobook together in Voxendium.</p>
+<p class="cta" id="open-wrap" hidden><a class="btn" id="open" href="#">Open in Voxendium</a></p>
+<p class="note" id="bad" role="alert" hidden>This invite link is incomplete. Ask your friend to send it again.</p>
+<noscript><p class="note">To join, open this link in a browser with JavaScript turned on.</p></noscript>
+<div class="card">
+<h2>Don't have the app yet?</h2>
+<p>Voxendium is coming to Google Play. <a href="index.html">About Voxendium</a></p>
+</div>
+<p>Both phones need to be on the same Wi-Fi, hotspot or VPN. <a href="guides.html#listen-together">Listen Together guide</a></p>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.hash.slice(1) || location.search.slice(1));
+  var hs = q.getAll('h'), b = q.get('b'), a = q.get('a'), c = (q.get('c') || '').replace(/[\s-]/g, '');
+  var ok = hs.every(function (h) { return /^[0-9A-Za-z.\-]+:\d{2,5}$/.test(h); }) &&
+    (b === null || /^[0-9a-f]{8}$/.test(b)) && /^[0-9A-Za-z]{16}$/.test(c) &&
+    (hs.length > 0 || b !== null) && (a === null || a === 'audioshelf');
+  if (!ok) { document.getElementById('bad').hidden = false; return; }
+  var parts = hs.map(function (h) { return 'h=' + h; });
+  if (b !== null) parts.push('b=' + b);
+  var url = (a || 'voxendium') + '://join?' + parts.join('&') + '&c=' + c;
+  var link = document.getElementById('open');
+  link.href = url;
+  if (a) link.textContent = 'Open in Audioshelf';
+  document.getElementById('open-wrap').hidden = false;
+  try { // open the app once; Back must not loop
+    if (!sessionStorage.getItem(url)) { sessionStorage.setItem(url, '1'); location.href = url; }
+  } catch (e) {}
+})();
+</script>
+<footer>
+<a href="index.html">Voxendium</a> &middot; <a href="features.html">Features</a> &middot; <a href="guides.html">Guides</a> &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms</a><br>Support: <a href="mailto:support@voxendium.com">support@voxendium.com</a> &middot; Feedback: <a href="mailto:feedback@voxendium.com">feedback@voxendium.com</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.voxendium",
+      "sha256_cert_fingerprints": [
+        "A8:CF:90:16:2E:65:5E:23:C9:1B:3F:00:E8:78:C7:9A:65:E6:B4:9A:B8:42:CA:CE:2F:C1:67:3E:35:03:DD:9F"
+      ]
+    }
+  }
+]
